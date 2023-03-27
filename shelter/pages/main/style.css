@@ -431,3 +431,94 @@
     width: 1026px;
     height: 140px;
   }
+  /* In addition */
+.donation-wrapper {
+    display: flex;
+    width: 1280px;
+    height: 462px;
+    background: #f6f6f6;
+  }
+  .donation-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 80px auto 100px;
+    width: 915px;
+    height: 283px;
+  }
+  .donation-dog-wrapper {
+    width: 505px;
+    height: 261px;
+    margin: auto 0px;
+  }
+  .donation-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 380px;
+    height: 283px;
+    margin-left: 30px;
+    margin-right: 0px;
+    align-items: flex-start;
+  }
+  .donation-title {
+    width: 300px;
+    height: 90px;
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.06em;
+    color: #545454;
+  }
+  .paragraf-bank {
+    /* width: 307px; */
+    height: 17px;
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 110%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.06em;
+    color: #545454;
+  }
+  .button-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    width: 349px;
+    height: 43px;
+    background: #f1cdb3;
+    border-radius: 9px;
+    text-decoration: none;
+  }
+  .button-card-number {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 115%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.06em;
+    color: #545454;
+  }
+  .bank-legal-text {
+    display: flex;
+    align-items: center;
+    width: 380px;
+    height: 72px;
+    font-family: "Arial";
+    font-style: italic;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    color: #b2b2b2;
+  }
