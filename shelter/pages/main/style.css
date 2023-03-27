@@ -67,4 +67,36 @@
     padding: 60px 40px;
   }
 
+/* LOGO */
+.logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .header-logo {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 110%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.06em;
+    color: #f1cdb3;
+    text-decoration: none;
+  }
+  .sub-logo {
+    font-family: "Arial";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 15px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.1em;
+    color: #ffffff;
+    margin: auto;
+  }
+
   
