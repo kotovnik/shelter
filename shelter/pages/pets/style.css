@@ -1,0 +1,57 @@
+@font-face {
+    font-family: "Arial";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../../assets/fonts/arial/arial-regular.ttf") format("ttf");
+  }
+  @font-face {
+    font-family: "Arial";
+    font-style: bold;
+    font-weight: 700;
+    src: url("../../assets/fonts/arial/arial-bold.ttf") format("ttf");
+  }
+  @font-face {
+    font-family: "Arial";
+    font-style: italic;
+    font-weight: 400;
+    src: url("../../assets/fonts/arial/arial-italic.ttf") format("ttf");
+  }
+  @font-face {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../../assets/fonts/arial/georgia-regular.ttf") format("ttf");
+  }
+  @font-face {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../../assets/fonts/arial/georgia-bold.ttf") format("ttf");
+  }
+  /* Шрифты */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 15px;
+    line-height: 24px;
+  }
+  body,
+  html {
+    height: 100%;
+  }
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  /* Общие стили*/
