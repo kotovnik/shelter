@@ -132,3 +132,113 @@
     border-bottom: 3px solid #f1cdb3;
     text-decoration: none;
   }
+
+  /* OUR PETS */
+.our-pets-wrapper {
+    display: flex;
+    width: 1280px;
+    height: 877px;
+    padding: 80px 40px 100px;
+    background: #f6f6f6;
+  }
+  .our-pets-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 1200px;
+    height: 697px;
+  }
+  .our-pets-title {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: 0.06em;
+    color: #545454;
+    width: 400px;
+    height: 90px;
+    align-self: center;
+  }
+  .wrapper-cards-of-pets {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1200px;
+    height: 435px;
+  }
+  .btn-arrow {
+    width: 52px;
+    height: 52px;
+    border: 2px solid #f1cdb3;
+    box-sizing: border-box;
+    border-radius: 100px;
+    align-self: center;
+  }
+  .cards-of-pets {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fafafa;
+    border-radius: 9px;
+    width: 270px;
+    height: 435px;
+  }
+  .cards-of-pets:hover {
+    background: #ffffff;
+    cursor: pointer;
+  }
+  .foto-pets {
+    width: 270px;
+    height: 270px;
+  }
+  .name-of-pets {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 23px;
+    display: flex;
+    align-self: center;
+    text-align: center;
+    letter-spacing: 0.06em;
+    color: #545454;
+  }
+  .button-learn-more {
+    display: flex;
+    align-self: center;
+    width: 207px;
+    height: 52px;
+    border-radius: 100px;
+    text-decoration: none;
+    border: 2px solid #f1cdb3;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+  }
+  .button-learn-more:hover {
+    cursor: pointer;
+    background: #fddcc4;
+  }
+  .button-know-rest {
+    display: flex;
+    align-self: center;
+    padding: 15px 45px;
+    width: 261px;
+    height: 52px;
+    background: #f1cdb3;
+    border-radius: 100px;
+    text-decoration: none;
+  }
+  .button-know-rest:hover {
+    cursor: pointer;
+    background: #fddcc4;
+  }
+  .button-text-know-rest {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+    margin: auto;
+  }
