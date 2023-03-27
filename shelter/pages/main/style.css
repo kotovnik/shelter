@@ -369,3 +369,65 @@
     color: #292929;
     margin: auto;
   }
+  /* HELP */
+.help-wrapper {
+    width: 1280px;
+    height: 611px;
+    background: #ffffff;
+  }
+  .help-container {
+    display: flex;
+    /* justify-content: space-between; */
+    flex-direction: column;
+    width: 1200px;
+    height: 431px;
+    margin: 80px 40px 100px;
+    background: #ffffff;
+    align-items: center;
+  }
+  .help-title {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: 0.06em;
+    color: #545454;
+    height: 90px;
+    width: 310px;
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .help-list-box-1 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 1026px;
+    height: 140px;
+  }
+  .help-list-item-container {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    height: 113px;
+  }
+  .help-title-item {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 115%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.06em;
+    color: #545454;
+  }
+  .help-list-box-2 {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    width: 1026px;
+    height: 140px;
+  }
