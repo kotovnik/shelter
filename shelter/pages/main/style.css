@@ -99,4 +99,38 @@
     margin: auto;
   }
 
-  
+  /* NAVIGATION */
+.nav {
+    display: flex;
+  }
+  .nav-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+  }
+  .nav-item {
+    display: flex;
+    align-items: center;
+    margin-left: 35px;
+    margin-right: 0px;
+    padding: 0;
+  }
+  .nav-link {
+    font-family: "Arial";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #cdcdcd;
+    text-decoration: none;
+  }
+  .nav-link-about-the-shelter {
+    font-family: "Arial";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #fafafa;
+    border-bottom: 3px solid #f1cdb3;
+    text-decoration: none;
+  }
