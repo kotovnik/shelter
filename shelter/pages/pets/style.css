@@ -151,6 +151,14 @@
     width: 1200px;
     height: 1162px;
   }
+  .wrapper-button-our-pets {
+    display: flex;
+    align-self: center;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 340px;
+    height: 52px;
+  }
   .our-pets-title {
     font-family: "Georgia";
     font-style: normal;
@@ -178,6 +186,24 @@
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
+  }
+  .btn-arrow-1 {
+    width: 52px;
+    height: 52px;
+    border: 2px solid #f1cdb3;
+    box-sizing: border-box;
+    border-radius: 100px;
+    align-self: center;
+    background: #F1CDB3;
+  }
+  .btn-arrow-left {
+    width: 52px;
+    height: 52px;
+    border: 2px solid #CDCDCD;
+    box-sizing: border-box;
+    border-radius: 100px;
+    align-self: center;
+    color: #CDCDCD;
   }
   .cards-of-pets {
     display: flex;
