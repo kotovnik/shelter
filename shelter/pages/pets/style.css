@@ -140,7 +140,7 @@
 .our-pets-wrapper {
     display: flex;
     width: 1280px;
-    height: 877px;
+    height: 1342px;
     padding: 80px 40px 100px;
     background: #f6f6f6;
   }
@@ -149,7 +149,7 @@
     flex-direction: column;
     justify-content: space-between;
     width: 1200px;
-    height: 697px;
+    height: 1162px;
   }
   .our-pets-title {
     font-family: "Georgia";
@@ -168,7 +168,7 @@
     flex-direction: row;
     justify-content: space-between;
     width: 1200px;
-    height: 435px;
+    height: 930px;
   }
   .btn-arrow {
     width: 52px;
