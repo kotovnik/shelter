@@ -56,4 +56,15 @@
     margin: 0 auto;
   }
   /* Общие стили*/
+
+  /* HEADER */
+
+.header-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 180px;
+    padding: 60px 40px;
+  }
+
   
