@@ -46,6 +46,7 @@
     font-size: 15px;
     line-height: 24px;
   }
+
   body,
   html {
     height: 100%;
@@ -62,14 +63,16 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    height: 180px;
-    padding: 60px 40px;
+    height: 120px;
+    width: 1280px;
+    padding: 30px 40px;
   }
   /* LOGO */
 .logo {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    
   }
   
   .header-logo {
@@ -81,7 +84,7 @@
     display: flex;
     align-items: center;
     letter-spacing: 0.06em;
-    color: #f1cdb3;
+    color: #545454;
     text-decoration: none;
   }
   .sub-logo {
@@ -93,7 +96,7 @@
     display: flex;
     align-items: center;
     letter-spacing: 0.1em;
-    color: #ffffff;
+    color: #292929;
     margin: auto;
   }
 
@@ -119,17 +122,17 @@
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #cdcdcd;
+    color: #545454;
     text-decoration: none;
   }
-  .nav-link-about-the-shelter {
+  .nav-link-our-pets {
     font-family: "Arial";
     font-style: normal;
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #fafafa;
-    border-bottom: 3px solid #f1cdb3;
+    color: #292929;
+    border-bottom: 3px solid #F1CDB3;
     text-decoration: none;
   }
 
