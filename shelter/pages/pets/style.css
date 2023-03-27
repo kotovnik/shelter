@@ -233,6 +233,17 @@
     cursor: pointer;
     background: #fddcc4;
   }
+  
+  .button-text {
+    font-family: "Georgia";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+    margin: auto;
+  }
+
   .button-text-know-rest {
     font-family: "Georgia";
     font-style: normal;
