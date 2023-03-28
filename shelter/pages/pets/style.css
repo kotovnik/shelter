@@ -201,6 +201,7 @@
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
+    cursor: pointer;
   }
   .btn-arrow-1 {
     width: 52px;
@@ -210,6 +211,7 @@
     border-radius: 100px;
     align-self: center;
     background: #F1CDB3;
+    cursor: pointer;
   }
   .btn-arrow-left {
     width: 52px;
@@ -219,6 +221,7 @@
     border-radius: 100px;
     align-self: center;
     color: #CDCDCD;
+    pointer-events: none;
   }
   .cards-of-pets {
     display: flex;

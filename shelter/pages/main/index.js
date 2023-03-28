@@ -1,0 +1,1 @@
+alert("All done! Score: 100 points");
