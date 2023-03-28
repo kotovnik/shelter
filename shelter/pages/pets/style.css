@@ -145,6 +145,7 @@
     color: #292929;
     border-bottom: 3px solid #F1CDB3;
     text-decoration: none;
+    pointer-events: none;
   }
 
   /* OUR PETS */
