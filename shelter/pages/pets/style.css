@@ -28,7 +28,14 @@
     font-weight: 400;
     src: url("../../assets/fonts/arial/georgia-bold.ttf") format("ttf");
   }
-  /* Шрифты */
+
+  @media screen {
+    html,
+    body {
+        scroll-behavior: smooth;
+    }
+  }
+  
   * {
     box-sizing: border-box;
     margin: 0;
@@ -124,6 +131,10 @@
     line-height: 160%;
     color: #545454;
     text-decoration: none;
+    transition: 1s;
+}
+  .nav-link:hover {
+    color: #f1cdb3;
   }
   .nav-link-our-pets {
     font-family: "Arial";
@@ -247,6 +258,7 @@
     border: 2px solid #f1cdb3;
     box-sizing: border-box;
     margin-bottom: 30px;
+    transition: 1s;
   }
   .button-learn-more:hover {
     cursor: pointer;
