@@ -35,6 +35,18 @@
         scroll-behavior: smooth;
     }
   }
+  :root {
+    --white-color: #ffffff;
+    --color-primary-normal: #F1CDB3;
+    --color-primary-light-hover: #FDDCC4;
+    --color-light-l-background-sections: #f6f6f6;
+    --color-light-s-text: #FAFAFA;
+    --color-dark-s-text: #CDCDCD;
+    --color-dark-3xl-text: #292929;
+    --color-dark-l-text: #545454;
+    --color-dark-xl-text: #4C4C4C;
+    --color-dark-m-text: #B2B2B2;
+  }
   
   * {
     box-sizing: border-box;
@@ -68,14 +80,14 @@
 
 header {
   height: 120px;
-  background: #FFFFFF;
+  background: var(--white-color);
 }
 .header-wrapper {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   padding: 30px 40px;
-  background: #FFFFFF;
+  background: var(--white-color);
 }
   /* LOGO */
 .logo {
@@ -94,7 +106,7 @@ header {
     font-size: 32px;
     line-height: 110%;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
     text-decoration: none;
   }
   .sub-logo {
@@ -107,7 +119,7 @@ header {
     font-size: 13px;
     line-height: 15px;
     letter-spacing: 0.1em;
-    color: #292929;
+    color: var(--color-dark-3xl-text);
   }
 
   /* NAVIGATION */
@@ -132,12 +144,12 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #545454;
+    color: var(--color-dark-l-text);
     text-decoration: none;
     transition: 1s;
 }
   .nav-link:hover {
-    color: #f1cdb3;
+    color: var(--color-primary-normal);
   }
   .nav-link-our-pets {
     font-family: "Arial";
@@ -145,15 +157,15 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #292929;
-    border-bottom: 3px solid #F1CDB3;
+    color: var(--color-dark-3xl-text);
+    border-bottom: 3px solid var(--color-primary-normal);
     text-decoration: none;
     pointer-events: none;
   }
 
   /* OUR PETS */
 main {
-  background: #f6f6f6;
+  background: var(--color-light-l-background-sections);
   height: 1342px;
   }
 .our-pets-wrapper {
@@ -170,7 +182,7 @@ main {
     font-size: 35px;
     line-height: 46px;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
     width: 400px;
     height: 90px;
     align-self: center;
@@ -198,7 +210,7 @@ main {
   .btn-arrow {
     width: 52px;
     height: 52px;
-    border: 2px solid #f1cdb3;
+    border: 2px solid var(--color-primary-normal);
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
@@ -207,34 +219,34 @@ main {
   .btn-arrow-1 {
     width: 52px;
     height: 52px;
-    border: 2px solid #f1cdb3;
+    border: 2px solid var(--color-primary-normal);
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
-    background: #F1CDB3;
+    background: var(--color-primary-normal);
     cursor: pointer;
   }
   .btn-arrow-left {
     width: 52px;
     height: 52px;
-    border: 2px solid #CDCDCD;
+    border: 2px solid var(--color-dark-s-text);
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
-    color: #CDCDCD;
+    color: var(--color-dark-s-text);
     pointer-events: none;
   }
   .cards-of-pets {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background: #fafafa;
+    background: var(--color-light-s-text);
     border-radius: 9px;
     width: 270px;
     height: 435px;
   }
   .cards-of-pets:hover {
-    background: #ffffff;
+    background: var(--white-color);
     cursor: pointer;
   }
   .foto-pets {
@@ -251,7 +263,7 @@ main {
     align-self: center;
     text-align: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .button-learn-more {
     display: flex;
@@ -260,14 +272,14 @@ main {
     height: 52px;
     border-radius: 100px;
     text-decoration: none;
-    border: 2px solid #f1cdb3;
+    border: 2px solid var(--color-primary-normal);
     box-sizing: border-box;
     margin-bottom: 30px;
     transition: 1s;
   }
   .button-learn-more:hover {
     cursor: pointer;
-    background: #fddcc4;
+    background: var(--color-primary-light-hover);
   }
   .button-know-rest {
     display: flex;
@@ -275,13 +287,13 @@ main {
     padding: 15px 45px;
     width: 261px;
     height: 52px;
-    background: #f1cdb3;
+    background: var(--color-primary-normal);
     border-radius: 100px;
     text-decoration: none;
   }
   .button-know-rest:hover {
     cursor: pointer;
-    background: #fddcc4;
+    background: var(--color-primary-light-hover);
   }
   
   .button-text {
@@ -290,7 +302,7 @@ main {
     font-weight: 400;
     font-size: 17px;
     line-height: 130%;
-    color: #292929;
+    color: var(--color-dark-3xl-text);
     margin: auto;
     letter-spacing: 0.06em;
   }
@@ -301,7 +313,7 @@ main {
     font-weight: 400;
     font-size: 17px;
     line-height: 130%;
-    color: #292929;
+    color: var(--color-dark-3xl-text);
     margin: auto;
   }
 
@@ -347,7 +359,7 @@ footer {
     font-size: 35px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #ffffff;
+    color: var(--white-color);
     align-self: flex-start;
   }
   .footer-list-item-container {
@@ -364,7 +376,7 @@ footer {
     font-size: 20px;
     line-height: 115%;
     letter-spacing: 0.06em;
-    color: #f1cdb3;
+    color: var(--color-primary-normal);
     margin-left: 20px;
   }
   .no-underline {

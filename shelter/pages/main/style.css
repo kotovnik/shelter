@@ -35,6 +35,18 @@
         scroll-behavior: smooth;
     }
   }
+  :root {
+    --white-color: #ffffff;
+    --color-primary-normal: #F1CDB3;
+    --color-primary-light-hover: #FDDCC4;
+    --color-light-l-background-sections: #f6f6f6;
+    --color-light-s-text: #FAFAFA;
+    --color-dark-s-text: #CDCDCD;
+    --color-dark-3xl-text: #292929;
+    --color-dark-l-text: #545454;
+    --color-dark-xl-text: #4C4C4C;
+    --color-dark-m-text: #B2B2B2;
+  }
   * {
     box-sizing: border-box;
     margin: 0;
@@ -95,7 +107,7 @@ header {
     display: flex;
     align-items: center;
     letter-spacing: 0.06em;
-    color: #f1cdb3;
+    color: var(--color-primary-normal);
     text-decoration: none;
   }
   .sub-logo {
@@ -107,7 +119,7 @@ header {
     display: flex;
     align-items: center;
     letter-spacing: 0.1em;
-    color: #ffffff;
+    color: var(--white-color);
     margin: auto;
     margin-top: 10px;
   }
@@ -135,12 +147,12 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #cdcdcd;
+    color: var(--color-dark-s-text);
     text-decoration: none;
     transition: 1s;
   }
   .nav-link:hover {
-    color: #f1cdb3;
+    color: var(--color-primary-normal);
   }
   .nav-link-about-the-shelter {
     font-family: "Arial";
@@ -148,8 +160,8 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #fafafa;
-    border-bottom: 3px solid #f1cdb3;
+    color: var(--color-light-s-text);
+    border-bottom: 3px solid var(--color-primary-normal);
     text-decoration: none;
     pointer-events: none;
   }
@@ -188,7 +200,7 @@ header {
     font-weight: 400;
     font-size: 44px;
     line-height: 130%;
-    color: #ffffff;
+    color: var(--white-color);
   }
   .article-title {
     font-family: "Arial";
@@ -196,13 +208,13 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #cdcdcd;
+    color: var(--color-dark-s-text);
   }
   .button {
     display: flex;
     width: 207px;
     height: 52px;
-    background: #f1cdb3;
+    background: var(--color-primary-normal);
     border-radius: 100px;
     text-decoration: none;
     transition: 1s;
@@ -219,7 +231,7 @@ header {
     font-size: 17px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #292929;
+    color: var(--color-dark-3xl-text);
     margin: auto;
   }
 
@@ -237,7 +249,7 @@ header {
   /* ABOUT THE SHELTER */
   .about {
     height: 588px;
-    background: #ffffff;
+    background: var(--white-color);
   }
   .about-wrapper {
     display: flex;
@@ -266,7 +278,7 @@ header {
     font-size: 35px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
     width: 370px;
     height: 90px;
   }
@@ -276,12 +288,12 @@ header {
     font-weight: 400;
     font-size: 15px;
     line-height: 160%;
-    color: #4c4c4c;
+    color: var(--color-dark-xl-text);
   }
   /* OUR PETS */
 .our-pets-container {
     height: 877px;
-    background: #f6f6f6;
+    background: var(--color-light-l-background-sections);
   }
   
 .our-pets-wrapper {
@@ -298,7 +310,7 @@ header {
     font-size: 35px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
     width: 400px;
     height: 90px;
     align-self: center;
@@ -320,7 +332,7 @@ header {
   .btn-arrow {
     width: 52px;
     height: 52px;
-    border: 2px solid #f1cdb3;
+    border: 2px solid var(--color-primary-normal);
     box-sizing: border-box;
     border-radius: 100px;
     align-self: center;
@@ -329,13 +341,13 @@ header {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background: #fafafa;
+    background: var(--color-light-s-text);
     border-radius: 9px;
     width: 270px;
     height: 435px;
   }
   .cards-of-pets:hover {
-    background: #ffffff;
+    background: var(--white-color);
     cursor: pointer;
   }
   .foto-pets {
@@ -352,7 +364,7 @@ header {
     align-self: center;
     text-align: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .button-learn-more {
     display: flex;
@@ -361,7 +373,7 @@ header {
     height: 52px;
     border-radius: 100px;
     text-decoration: none;
-    border: 2px solid #f1cdb3;
+    border: 2px solid var(--color-primary-normal);
     box-sizing: border-box;
     margin-bottom: 30px;
     transition: 1s;
@@ -377,7 +389,7 @@ header {
     padding: 15px 40px;
     width: 261px;
     height: 52px;
-    background: #f1cdb3;
+    background: var(--color-primary-normal);
     border-radius: 100px;
     text-decoration: none;
     letter-spacing: 0.06em;
@@ -393,14 +405,14 @@ header {
     font-weight: 400;
     font-size: 17px;
     line-height: 130%;
-    color: #292929;
+    color: var(--color-dark-3xl-text);
     margin: auto;
   }
   
   /* HELP */
 .help {
     height: 611px;
-    background: #ffffff;
+    background: var(--white-color);
     /* scroll-behavior: smooth; */
   }
   .help-wrapper {
@@ -417,7 +429,7 @@ header {
     font-size: 35px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
     height: 90px;
     width: 310px;
     text-align: center;
@@ -447,7 +459,7 @@ header {
     align-items: center;
     text-align: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .help-list-box-2 {
     display: flex;
@@ -462,7 +474,7 @@ header {
   /* In addition */
   .donation {
     height: 462px;
-    background: #f6f6f6;
+    background: var(--color-light-l-background-sections);
   }
   .donation-wrapper {
     display: flex;
@@ -496,7 +508,7 @@ header {
     display: flex;
     align-items: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .paragraf-bank {
     /* width: 307px; */
@@ -509,7 +521,7 @@ header {
     display: flex;
     align-items: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .button-card {
     display: flex;
@@ -519,7 +531,7 @@ header {
     padding: 10px 15px;
     width: 349px;
     height: 43px;
-    background: #f1cdb3;
+    background: var(--color-primary-normal);
     border-radius: 9px;
     text-decoration: none;
   }
@@ -532,7 +544,7 @@ header {
     display: flex;
     align-items: center;
     letter-spacing: 0.06em;
-    color: #545454;
+    color: var(--color-dark-l-text);
   }
   .bank-legal-text {
     display: flex;
@@ -544,7 +556,7 @@ header {
     font-weight: 400;
     font-size: 12px;
     line-height: 150%;
-    color: #b2b2b2;
+    color: var(--color-dark-m-text);
   }
 
   /* FOOTER */
@@ -590,7 +602,7 @@ footer {
     font-size: 35px;
     line-height: 130%;
     letter-spacing: 0.06em;
-    color: #ffffff;
+    color: var(--white-color);
     align-self: flex-start;
   }
   .footer-list-item-container {
@@ -607,7 +619,7 @@ footer {
     font-size: 20px;
     line-height: 115%;
     letter-spacing: 0.06em;
-    color: #f1cdb3;
+    color: var(--color-primary-normal);
     margin-left: 20px;
   }
   .no-underline {
