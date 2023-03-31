@@ -9,32 +9,33 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header class="header-wrapper container">
-        <div class="logo">
-          <h1><a href="./../main/index.html" class="header-logo">Cozy House</a></h1>
-          <p class="sub-logo">Shelter for pets in Boston</p>
+    <header>
+        <div class="header-wrapper container">
+            <div class="logo">
+                <h1><a href="./../main/index.html" class="header-logo">Cozy House</a></h1>
+                <p class="sub-logo">Shelter for pets in Boston</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item about">
+                    <a href="./../main/index.html" class="nav-link">About the shelter</a>
+                    </li>
+                    <li class="nav-item">
+                    <a href="./../pets/index.html" class="nav-link-our-pets">Our pets</a>
+                    </li>
+                    <li class="nav-item">
+                    <a href="./../main/index.html#help" class="nav-link">Help the shelter</a>
+                    </li>
+                    <li class="nav-item">
+                    <a href="#footer" class="nav-link">Contacts</a>
+                    </li>
+                </ul>
+            </nav>
         </div>
-        <nav class="nav">
-            <ul class="nav-list">
-                <li class="nav-item about">
-                <a href="./../main/index.html" class="nav-link">About the shelter</a>
-                </li>
-                <li class="nav-item">
-                <a href="./../pets/index.html" class="nav-link-our-pets">Our pets</a>
-                </li>
-                <li class="nav-item">
-                <a href="./../main/index.html#help" class="nav-link">Help the shelter</a>
-                </li>
-                <li class="nav-item">
-                <a href="#footer" class="nav-link">Contacts</a>
-                </li>
-            </ul>
-        </nav>
     </header>
     <main>
     <!-- Our Friends -->
         <div class="our-pets-wrapper container" id="our-friends-block">
-            <div class="our-pets-container">
                 <h3 class="our-pets-title"> Our friends who <br> are looking for a house</h3>
                 <div class="wrapper-cards-of-pets">
                     <div class="cards-of-pets">
@@ -117,12 +118,11 @@
                     <input type="button" value="&#62;" class="btn-arrow">
                     <input type="button" value="&#62; &#62;" class="btn-arrow">
                 </div>
-            </div>
         </div>
     </main>
     <!-- FOOTER -->
-    <footer class="footer-wrapper container" id="footer">
-        <div class="footer-container">
+    <footer class="footer" id="footer">
+        <div class="footer-wrapper  container">
             <div class="contacts-wrapper">
                 <h3 class="footer-title">For questions and suggestions</h3>
                 <div class="footer-list-item-container">
@@ -148,7 +148,7 @@
                     <a href="https://goo.gl/maps/Z9HKQqyMuP5tdLMXA" target="_blank" class="footer-icon">
                         <img src="./../../assets/icons/icon-marker.svg" alt="place" class="icon-place">
                     </a>
-                    <p class="footer-list-item-text">1 Central Street, Boston (entrance from the store)</p>
+                    <p class="footer-list-item-text">1 Central Street, Boston<br>(entrance from the store)</p>
                 </div>
                 <div class="footer-list-item-container">
                     <a href="https://goo.gl/maps/zeUhLUC22cr5yG8H8" target="_blank" class="footer-icon">

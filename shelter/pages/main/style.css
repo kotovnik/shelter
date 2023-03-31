@@ -57,10 +57,15 @@
   html {
     height: 100%;
   }
+  main.header {
+    background-size: 100% 100%;
+  }
   .container {
     max-width: 1280px;
     margin: 0 auto;
+
   }
+  
   /* Общие стили*/
 
   /* HEADER */
@@ -157,6 +162,7 @@
     background: url(../../assets/img/noise_transparent@2x.png),
       radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
       linear-gradient(0deg, #211f20, #211f20);
+      
     /* background: url(../../assets/img/noise_transparent@2x.png),
       radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
       #211f20;*/
@@ -286,6 +292,7 @@
     padding: 80px 40px 100px;
     background: #f6f6f6;
   }
+  
   .our-pets-container {
     display: flex;
     flex-direction: column;
