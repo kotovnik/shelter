@@ -9,51 +9,55 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header class="header-wrapper container">
-        <div class="logo">
-            <h1><a href="#" class="header-logo">Cozy House</a></h1>
-            <p class="sub-logo">Shelter for pets in Boston</p>
-        </div>
-        <nav class="nav">
-            <ul class="nav-list">
-                <li class="nav-item about">
-                    <a href="#about-the-shelter" class="nav-link-about-the-shelter">About the shelter</a>
-                </li>
-                <li class="nav-item">
-                    <a href="./../pets/index.html" class="nav-link">Our pets</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#help" class="nav-link">Help the shelter</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#footer" class="nav-link">Contacts</a>
-                </li>
-            </ul>
-        </nav>
+    <header>
+        <div class="header-wrapper container">
+            <div class="logo">
+                <h1><a href="#" class="header-logo">Cozy House</a></h1>
+                <p class="sub-logo">Shelter for pets in Boston</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#about-the-shelter" class="nav-link-about-the-shelter">About the shelter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./../pets/index.html" class="nav-link">Our pets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#help" class="nav-link">Help the shelter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#footer" class="nav-link">Contacts</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>    
     </header>
     <main>
         <!-- NOT ONLY -->
-        <div class="not-only-wrapper container">
-            <div class="not-only-container">
-                <div class="not-only-title-section">
-                        <h2 class="section-title">Not only people need a house</h2>
+        <div class="not-only-background-container">
+            <div class="not-only-wrapper container">
+                <div class="not-only-container">
+                    <div class="not-only-title-section">
+                            <h2 class="section-title">Not only people need a house</h2>
+                    </div>
+                    <p class="article-title">
+                        We offer to give a chance to a little and nice puppy with an
+                        extremely wide and open heart. He or she will love you more than
+                        anybody else in the world, you will see!
+                    </p>
+                    <a href="#our-friends-block" class="button">
+                        <p class="button-text">Make a Friend</p>
+                    </a>
                 </div>
-                <p class="article-title">
-                    We offer to give a chance to a little and nice puppy with an
-                    extremely wide and open heart. He or she will love you more than
-                    anybody else in the world, you will see!
-                </p>
-                <a href="#our-friends-block" class="button">
-                    <p class="button-text">Make a Friend</p>
+                <a href="#" class="start-screen-puppy">
+                    <img src="./../../assets/img/start-screen-puppy.png" alt="puppy" class="puppy">
                 </a>
             </div>
-            <a href="#" class="start-screen-puppy">
-                <img src="./../../assets/img/start-screen-puppy.png" alt="puppy" class="puppy">
-            </a>
         </div>
         <!-- About the shelter -->
-        <div class="about-wrapper container">
-            <div class="about-container">
+        <div class="about">
+            <div class="about-wrapper container">
                 <a href="#" class="wrapper-about-pets">
                     <img src="../../assets/img/about-pets.png" alt="Pets" class="about-pets">
                 </a>
@@ -79,10 +83,10 @@
             </div>
         </div>
         <!-- Our Friends -->
-        <div class="our-pets-wrapper container" id="our-friends-block">
-            <div class="our-pets-container">
+        <div class="our-pets-container" id="our-friends-block">
+            <div class="our-pets-wrapper container">
                 <h3 class="our-pets-title">
-                    Our friends who <br> are looking for a house
+                    Our friends who<br>are looking for a house
                 </h3>
                 <div class="wrapper-cards-of-pets">
                     <input type="button" value="&larr;" class="btn-arrow">
@@ -119,8 +123,8 @@
             </div>
         </div>
         <!-- Help -->
-        <div class="help-wrapper container" id="help">
-            <div class="help-container">
+        <div class="help " id="help">
+            <div class="help-wrapper container">
                 <h3 class="help-title">How you can help our shelter</h3>
                 <div class="help-list-box-1">
                     <div class="help-list-item-container">
@@ -184,8 +188,8 @@
             </div>
         </div>
         <!-- In addition -->
-        <div class="donation-wrapper container">
-            <div class="donation-container">
+        <div class="donation">
+            <div class="donation-wrapper">
                 <a href="" class="donation-dog-wrapper">
                     <img src="./../../assets/img/donation-dog.png" alt="Puppy" class="donation-dog">
                 </a>
@@ -207,8 +211,8 @@
         </div>
     </main>
     <!-- FOOTER -->
-    <footer class="footer-wrapper container" id="footer">
-        <div class="footer-container">
+    <footer class="footer" id="footer">
+        <div class="footer-wrapper container">
             <div class="contacts-wrapper">
                 <h3 class="footer-title">For questions and suggestions</h3>
                 <div class="footer-list-item-container">

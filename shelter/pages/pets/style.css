@@ -312,14 +312,14 @@ footer {
       radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
       linear-gradient(0deg, #211f20, #211f20);
   }
-  .footer-wrapper {
+.footer-wrapper {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     padding: 40px 40px 0;
   }
   
-  .contacts-wrapper {
+.contacts-wrapper {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -327,7 +327,7 @@ footer {
     height: 234px;
     margin-top: 15px;
   }
-  .address-wrapper {
+.address-wrapper {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -335,11 +335,11 @@ footer {
     height: 234px;
     margin-top: 15px;
   }
-  .footer-puppy-wrapper {
+.footer-puppy-wrapper {
     width: 300px;
     height: 310px;
   }
-  .footer-title {
+.footer-title {
     height: 90px;
     font-family: "Georgia";
     font-style: normal;
@@ -349,7 +349,6 @@ footer {
     letter-spacing: 0.06em;
     color: #ffffff;
     align-self: flex-start;
-    /* margin-top: 15px; */
   }
   .footer-list-item-container {
     display: flex;
@@ -367,7 +366,6 @@ footer {
     letter-spacing: 0.06em;
     color: #f1cdb3;
     margin-left: 20px;
-    /* align-self: center; */
   }
   .no-underline {
     align-self: center;
