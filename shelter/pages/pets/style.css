@@ -109,6 +109,11 @@ header {
     color: var(--color-dark-l-text);
     text-decoration: none;
   }
+  .header-logo:hover {
+    cursor: pointer;
+    color: var(--color-dark-3xl-text);
+    font-weight: 500;
+  }
   .sub-logo {
     display: flex;
     align-items: center;
@@ -128,15 +133,11 @@ header {
   }
   .nav-list {
     display: flex;
-    /* list-style: none; */
-    /* padding: 0; */
   }
   .nav-item {
     display: flex;
     align-items: center;
     margin-left: 35px;
-    /* margin-right: 0px; */
-    /* padding: 0; */
   }
   .nav-link {
     font-family: "Arial";
@@ -149,7 +150,7 @@ header {
     transition: 1s;
 }
   .nav-link:hover {
-    color: var(--color-primary-normal);
+    color: var(--color-primary-light-hover);
   }
   .nav-link-our-pets {
     font-family: "Arial";
@@ -205,8 +206,14 @@ main {
     margin-top: 30px;
     width: 340px;
     height: 52px;
+    cursor: pointer;
+    transition: 1s;
   }
-  
+  .wrapper-button-our-pets:hover {
+    transition: 1s;
+    cursor: pointer;
+    width: 300px;
+  }
   .btn-arrow {
     width: 52px;
     height: 52px;
@@ -215,6 +222,13 @@ main {
     border-radius: 100px;
     align-self: center;
     cursor: pointer;
+    transition: 1s;
+    background-color: var(--color-light-l-background-sections);
+  }
+  .btn-arrow:hover {
+    cursor: pointer;
+    transition: 1s;
+    background-color: var(--color-primary-light-hover);
   }
   .btn-arrow-1 {
     width: 52px;
@@ -225,6 +239,11 @@ main {
     align-self: center;
     background: var(--color-primary-normal);
     cursor: pointer;
+    transition: 1s;
+  }
+  .btn-arrow-1:hover {
+    transition: 1s;
+    background-color: var(--color-primary-light-hover);
   }
   .btn-arrow-left {
     width: 52px;
@@ -234,6 +253,7 @@ main {
     border-radius: 100px;
     align-self: center;
     color: var(--color-dark-s-text);
+    background-color: var(--color-light-l-background-sections);
     pointer-events: none;
   }
   .cards-of-pets {
@@ -244,10 +264,18 @@ main {
     border-radius: 9px;
     width: 270px;
     height: 435px;
+    transition: 1s;
   }
   .cards-of-pets:hover {
     background: var(--white-color);
     cursor: pointer;
+    box-shadow: 0 0 5px 1px var(--color-dark-s-text);
+    transition: 1s;
+  }
+  .cards-of-pets:hover .button-learn-more {
+    cursor: pointer;
+    background: var(--color-primary-light-hover);
+    transition: 1s;
   }
   .foto-pets {
     width: 270px;
@@ -280,20 +308,7 @@ main {
   .button-learn-more:hover {
     cursor: pointer;
     background: var(--color-primary-light-hover);
-  }
-  .button-know-rest {
-    display: flex;
-    align-self: center;
-    padding: 15px 45px;
-    width: 261px;
-    height: 52px;
-    background: var(--color-primary-normal);
-    border-radius: 100px;
-    text-decoration: none;
-  }
-  .button-know-rest:hover {
-    cursor: pointer;
-    background: var(--color-primary-light-hover);
+    transition: 1s;
   }
   
   .button-text {
@@ -305,16 +320,6 @@ main {
     color: var(--color-dark-3xl-text);
     margin: auto;
     letter-spacing: 0.06em;
-  }
-
-  .button-text-know-rest {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 17px;
-    line-height: 130%;
-    color: var(--color-dark-3xl-text);
-    margin: auto;
   }
 
   /* FOOTER */
