@@ -367,12 +367,17 @@ footer {
     color: var(--white-color);
     align-self: flex-start;
   }
-  .footer-list-item-container {
+  .footer-link-container {
     display: flex;
     flex-direction: row;
     align-self: flex-start;
     align-items: center;
     line-height: 115%;
+    transition: 1s;
+  }
+  .footer-link-container:hover .footer-list-item-text {
+    color: var(--color-primary-light-hover);
+    transition: 1s;
   }
   .footer-list-item-text {
     font-family: "Georgia";
@@ -385,6 +390,8 @@ footer {
     margin-left: 20px;
   }
   .no-underline {
-    align-self: center;
     text-decoration: none;
+  }
+  .icon-place {
+    height: 32px;
   }
