@@ -427,7 +427,7 @@ header {
     display: flex;
     /* justify-content: space-between; */
     flex-direction: column;
-    padding: 80px 127px 100px;
+    padding: 80px 40px 100px;
     align-items: center;
   }
   .help-title {
@@ -441,14 +441,13 @@ header {
     height: 90px;
     width: 310px;
     text-align: center;
-    margin-bottom: 60px;
+    margin: 0 auto 60px
   }
-  .help-list-box-1 {
+  .help-list-box {
     display: flex;
-    justify-content: space-between;
-    flex-direction: row;
-    width: 1026px;
-    height: 140px;
+    flex-wrap: wrap;
+    gap: 55px 120px;
+    justify-content: center;
   }
   .help-list-item-container {
     display: flex;
@@ -469,7 +468,7 @@ header {
     letter-spacing: 0.06em;
     color: var(--color-dark-l-text);
   }
-  .help-list-box-2 {
+  /* .help-list-box-2 {
     display: flex;
     justify-content: space-between;
     flex-direction: row;
@@ -478,7 +477,7 @@ header {
     height: 140px;
     padding-left: 84px;
     padding-right: 84px;
-  }
+  } */
   /* In addition */
   .donation {
     height: 462px;
