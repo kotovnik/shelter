@@ -163,6 +163,9 @@ header {
     text-decoration: none;
     pointer-events: none;
   }
+  .burger {
+    display: none;
+  }
 
   /* OUR PETS */
 main {
@@ -324,7 +327,6 @@ main {
 
   /* FOOTER */
 footer {
-    height: 350px;
     background: url(../../assets/img/noise_transparent@2x.png),
       radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
       linear-gradient(0deg, #211f20, #211f20);
@@ -395,3 +397,32 @@ footer {
   .icon-place {
     height: 32px;
   }
+
+  @media screen and (max-width: 767px) {
+    .nav {
+      display: none;
+    }
+    .burger {
+      display: flex;
+    }
+  }
+
+  @media screen and (min-width: 601px) and (max-width: 1279px) {
+
+    /* FOOTER */
+  .footer-wrapper {
+    flex-wrap: wrap;
+    padding: 30px 63px 0;
+  }
+.contacts-wrapper {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+.address-wrapper {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  .footer-puppy {
+    margin: 65px auto 0;
+  }
+}
