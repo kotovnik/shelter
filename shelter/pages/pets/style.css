@@ -429,6 +429,7 @@ footer {
     flex-wrap: wrap;
     gap: 30px 40px;
     justify-content: space-between;
+    align-items: center;
     padding-right: 62px;
     padding-left: 62px;
   }
@@ -453,5 +454,79 @@ footer {
   }
   .footer-puppy {
     margin: 65px auto 0;
+  }
+}
+@media screen and (min-width: 20px) and (max-width: 600px) {
+  /* HEADER */
+  .header-wrapper {
+    padding: 30px 20px;
+  }
+  /* OUR FRIENDS */
+  .our-pets-wrapper {
+    padding: 42px 10px;
+  }
+  .our-pets-title {
+    font-size: 25px;
+    line-height: 32.5px;
+    max-width: 300px;
+    max-height: 64px;
+    margin-bottom: 0;
+  }
+  .wrapper-cards-of-pets {
+    display: flex;
+    gap: 30px;
+    padding: 42px 0;
+    flex-direction: column;
+    align-items: center;
+  }
+  .wrapper-button-our-pets {
+    margin-top: 0;
+    width: 300px;
+  }
+  .cards-of-pets-none320 {
+    display: none;
+  }
+  /* FOOTER */
+  .footer-wrapper {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 30px 10px 0;
+    /* justify-content: space-between; */
+  }
+  .footer-title {
+    font-size: 25px;
+    line-height: 130%;
+    align-self: flex-start;
+    text-align: center;
+  }
+  .contacts-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 278px;
+    height: 208px;
+    margin: 0 auto 40px;
+  }
+  .address-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 294px;
+    height: 222px;
+    margin: 0 auto 40px;
+  }
+  .footer-list-item-text {
+    margin-left: 19px;
+  }
+  .footer-link-container {
+    align-self: center;
+  }
+  .located {
+    margin-right: 25px;
+  }
+  .footer-puppy {
+    width: 260px;
+    height: 269px;
+    align-self: center;
   }
 }
