@@ -303,8 +303,8 @@ main.header {
   line-height: 130%;
   letter-spacing: 0.06em;
   color: var(--color-dark-l-text);
-  width: 400px;
-  height: 90px;
+  max-width: 400px;
+  max-height: 90px;
   align-self: center;
   text-align: center;
 }
@@ -417,7 +417,9 @@ main.header {
   color: var(--color-dark-3xl-text);
   margin: auto;
 }
-
+.arrow-320 {
+  display: none;
+}
 /* HELP */
 .help {
   background: var(--white-color);
@@ -436,8 +438,8 @@ main.header {
   line-height: 130%;
   letter-spacing: 0.06em;
   color: var(--color-dark-l-text);
-  height: 90px;
-  width: 310px;
+  max-height: 90px;
+  max-width: 310px;
   text-align: center;
   margin: 0 auto 60px;
 }
@@ -452,7 +454,7 @@ main.header {
   justify-content: space-between;
   flex-direction: column;
   align-items: center;
-  height: 113px;
+  max-height: 113px;
 }
 .help-title-item {
   font-family: "Georgia";
@@ -488,8 +490,8 @@ main.header {
   align-items: flex-start;
 }
 .donation-title {
-  width: 300px;
-  height: 90px;
+  max-width: 300px;
+  max-height: 90px;
   font-family: "Georgia";
   font-style: normal;
   font-weight: 400;
@@ -502,7 +504,6 @@ main.header {
 }
 .paragraf-bank {
   /* width: 307px; */
-  height: 17px;
   font-family: "Georgia";
   font-style: normal;
   font-weight: 400;
@@ -639,7 +640,7 @@ footer {
   /* стили для 768*/
   .container {
     max-width: 1279px;
-    min-width: 601px
+    min-width: 601px;
   }
   /* HEADER */
   .header-wrapper {
@@ -683,6 +684,7 @@ footer {
     margin: 0;
     align-self: center;
   }
+
   /* OUR FRIENDS */
   .our-pets-wrapper {
     padding: 80px 30px 100px;
@@ -699,12 +701,12 @@ footer {
   .help-wrapper {
     padding: 80px 55px 100px;
   }
-   .help-list-box {
+  .help-list-box {
     gap: 55px 60px;
   }
   .help-list-item-container {
-    width: 170px;
-    height: 113px;
+    max-width: 170px;
+    max-height: 113px;
   }
   /* IN ADDITION */
   .donation-wrapper {
@@ -723,22 +725,18 @@ footer {
     flex-wrap: wrap;
     padding: 30px 63px 0;
   }
-.contacts-wrapper {
+  .contacts-wrapper {
     margin-bottom: 0;
     margin-top: 0;
   }
-.address-wrapper {
+  .address-wrapper {
     margin-bottom: 0;
     margin-top: 0;
   }
   .footer-puppy {
     margin: 65px auto 0;
   }
-} 
-
-
-
-
+}
 
 @media screen and (min-width: 20px) and (max-width: 600px) {
   /* стили для 320*/
@@ -775,12 +773,171 @@ footer {
   }
   .puppy {
     margin-bottom: 0;
-    margin-right: 20px;
+    margin-right: 10px;
     max-width: 260px;
     max-height: 272px;
     align-self: end;
   }
   /* ABOUT WRAPPER */
+  .about-wrapper {
+    flex-direction: column-reverse;
+    padding: 42px 25px;
+  }
+  .about-pets {
+    max-width: 260px;
+    max-height: 353.6px;
+    margin-top: 42px;
+    align-self: center;
+  }
+  .about-the-shelter {
+    margin: 0;
+    align-self: center;
+  }
+  .about-the-shelter-title {
+    font-size: 25px;
+    text-align: center;
+  }
+  .about-the-shelter-text {
+    text-align: justify;
+  }
   /* OUR FRIENDS */
-}
+  .cards-of-pets-none-320 {
+    display: none;
+  }
+  .our-pets-wrapper {
+    padding: 42px 10px;
+  }
+  .our-pets-title {
+    font-size: 25px;
+    max-width: 300px;
+    max-height: 64px;
+  }
+  .cards-of-pets-container {
+    justify-content: center;
+    max-width: 300px;
+  }
+  .wrapper-cards-of-pets {
+    flex-direction: column;
+    /* justify-content: space-between; */
+    margin: 42px 0 20px;
+  }
+  .arrow-320 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 58px 42px;
+  }
+  /* HELP */
+  .help-wrapper {
+    padding: 42px 15px;
+  }
+  .help-title {
+    max-height: 64px;
+    max-width: 230px;
+    font-size: 25px;
+    /* text-align: center; */
+    margin: 0 0 42px;
+  }
+  .help-list-item-container {
+    height: 87px;
+    width: 130px;
+  }
+  .icon-help {
+    height: 50px;
+    width: 50px;
+  }
+  .help-title-item {
+    font-size: 15px;
+    margin-top: 15px;
+  }
+  .help-list-box {
+    gap: 30px 1px;
+    justify-content: space-between;
+  }
+  /* DONATION */
+  .donation-wrapper {
+    flex-direction: column-reverse;
+    padding: 42px 10px;
+  }
+  .donation-content {
+    /* flex-direction: column; */
+    gap: 24px;
+    margin-left: 0;
+    margin-right: 0;
+    align-items: center;
+  }
+  .donation-dog {
+    width: 260px;
+    height: 135.2px;
+    margin-top: 40px;
+  }
+  .donation-title {
+    max-width: 225px;
+    max-height: 64px;
+    font-size: 25px;
+    align-items: center;
+    text-align: center;
+  }
+  .paragraf-bank {
+    align-items: center;
+    letter-spacing: 0;
+  }
+  .button-card {
+    width: 281px;
+    height: 43px;
+  }
+  .button-card-number {
+  font-size: 15px;
+  }
+  .bank-legal-text {
+  width: 280px;
+  height: 90px;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: justify;
 
+  }
+  /* FOOTER */
+  .footer-wrapper {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 30px 10px 0;
+    /* justify-content: space-between; */
+  }
+  .footer-title {
+    font-size: 25px;
+    line-height: 130%;
+    align-self: flex-start;
+    text-align: center;
+  }
+  .contacts-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 278px;
+    height: 208px;
+    margin: 0 auto 40px;
+  }
+  .address-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 294px;
+    height: 222px;
+    margin: 0 auto 40px;
+  }
+  .footer-list-item-text {
+    margin-left: 19px;
+  }
+  .footer-link-container {
+    align-self: center;
+  }
+  .located {
+    margin-right: 25px;
+  }
+  .footer-puppy {
+    width: 260px;
+    height: 269px;
+    align-self: center;
+  }
+}

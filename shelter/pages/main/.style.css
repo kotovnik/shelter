@@ -1,27 +1,2 @@
-.our-pets-wrapper {
-    padding: 60px 30px 70px;
-  }
-  .our-pets-title {
-    margin-bottom: 30px;
-  }
-  .wrapper-cards-of-pets {
-    display: grid;
-    grid-template-columns: 50% 50%;
-    grid-template-rows: 1fr 1fr 1fr;
-    gap: 20px 10px;
-  }
-  .cards-of-pets-none768 {
-    display: none;
-  }
-  .wrapper-button-our-pets {
-    margin-top: 40px;
-  }
 
 
-
-  .wrapper-cards-of-pets {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 30px 40px;
-    justify-content: center;
-}
