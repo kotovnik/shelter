@@ -1,1 +1,1 @@
-alert("All done! Score: 100 points");
+alert("please, check later");
