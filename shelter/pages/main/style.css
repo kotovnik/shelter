@@ -708,7 +708,6 @@ footer {
   .help-list-item-container {
     width: 170px;
     height: 113px;
-    /* !!!!!!!!!! */
   }
   /* IN ADDITION */
   .donation-wrapper {
@@ -851,6 +850,7 @@ footer {
   .help-title-item {
     font-size: 15px;
     margin-top: 15px;
+    padding-top: 0;
   }
   .help-list-box {
     gap: 30px 1px;
