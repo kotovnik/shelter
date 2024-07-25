@@ -108,6 +108,7 @@ header {
   letter-spacing: 0.06em;
   color: var(--color-dark-l-text);
   text-decoration: none;
+  transition: 0.5s;
 }
 .header-logo:hover {
   cursor: pointer;
