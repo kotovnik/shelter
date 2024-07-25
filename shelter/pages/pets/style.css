@@ -113,6 +113,7 @@ header {
   cursor: pointer;
   color: var(--color-dark-3xl-text);
   font-weight: 500;
+  transition: 0.5s;
 }
 .sub-logo {
   display: flex;
@@ -208,11 +209,6 @@ main {
   height: 52px;
   cursor: pointer;
   transition: 1s;
-}
-.wrapper-button-our-pets:hover {
-  transition: 1s;
-  cursor: pointer;
-  width: 300px;
 }
 .btn-arrow {
   width: 52px;
@@ -394,4 +390,9 @@ footer {
 }
 .icon-place {
   height: 32px;
+}
+.footer-link-container:hover .icon-place {
+  background-color: var(--color-dark-3xl-text);
+  box-shadow: 0 0 5px 3px var(--color-dark-3xl-text);
+  transition: 1s;
 }

@@ -106,6 +106,12 @@ header {
   color: var(--color-primary-normal);
   text-decoration: none;
 }
+.header-logo:hover {
+  cursor: pointer;
+  color: var(--color-primary-light-hover);
+  font-weight: 500;
+  transition: 0.5s;
+}
 .sub-logo {
   font-family: "Arial";
   font-style: normal;
@@ -629,4 +635,9 @@ footer {
 }
 .icon-place {
   height: 32px;
+}
+.footer-link-container:hover .icon-place {
+  background-color: var(--color-dark-3xl-text);
+  box-shadow: 0 0 5px 3px var(--color-dark-3xl-text);
+  transition: 1s;
 }
