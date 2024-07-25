@@ -1,82 +1,82 @@
 @font-face {
-    font-family: "Arial";
-    font-style: normal;
-    font-weight: 400;
-    src: url("../../assets/fonts/arial/arial-regular.ttf") format("ttf");
-  }
-  @font-face {
-    font-family: "Arial";
-    font-style: bold;
-    font-weight: 700;
-    src: url("../../assets/fonts/arial/arial-bold.ttf") format("ttf");
-  }
-  @font-face {
-    font-family: "Arial";
-    font-style: italic;
-    font-weight: 400;
-    src: url("../../assets/fonts/arial/arial-italic.ttf") format("ttf");
-  }
-  @font-face {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    src: url("../../assets/fonts/arial/georgia-regular.ttf") format("ttf");
-  }
-  @font-face {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    src: url("../../assets/fonts/arial/georgia-bold.ttf") format("ttf");
-  }
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../../assets/fonts/arial/arial-regular.ttf") format("ttf");
+}
+@font-face {
+  font-family: "Arial";
+  font-style: bold;
+  font-weight: 700;
+  src: url("../../assets/fonts/arial/arial-bold.ttf") format("ttf");
+}
+@font-face {
+  font-family: "Arial";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../../assets/fonts/arial/arial-italic.ttf") format("ttf");
+}
+@font-face {
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../../assets/fonts/arial/georgia-regular.ttf") format("ttf");
+}
+@font-face {
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../../assets/fonts/arial/georgia-bold.ttf") format("ttf");
+}
 
-  @media screen {
-    html,
-    body {
-        scroll-behavior: smooth;
-    }
-  }
-  :root {
-    --white-color: #ffffff;
-    --color-primary-normal: #F1CDB3;
-    --color-primary-light-hover: #FDDCC4;
-    --color-light-l-background-sections: #f6f6f6;
-    --color-light-s-text: #FAFAFA;
-    --color-dark-s-text: #CDCDCD;
-    --color-dark-3xl-text: #292929;
-    --color-dark-l-text: #545454;
-    --color-dark-xl-text: #4C4C4C;
-    --color-dark-m-text: #B2B2B2;
-  }
-  
-  * {
-    box-sizing: border-box;
-    margin: 0;
-  }
-  
-  html {
+@media screen {
+  html,
+  body {
     scroll-behavior: smooth;
   }
-  body {
-    min-height: 100vh;
-    margin: 0;
-    padding: 0;
-    flex-direction: column;
-    justify-content: space-between;
-    font-size: 15px;
-    line-height: 24px;
-  }
+}
+:root {
+  --white-color: #ffffff;
+  --color-primary-normal: #f1cdb3;
+  --color-primary-light-hover: #fddcc4;
+  --color-light-l-background-sections: #f6f6f6;
+  --color-light-s-text: #fafafa;
+  --color-dark-s-text: #cdcdcd;
+  --color-dark-3xl-text: #292929;
+  --color-dark-l-text: #545454;
+  --color-dark-xl-text: #4c4c4c;
+  --color-dark-m-text: #b2b2b2;
+}
 
-  body,
-  html {
-    height: 100%;
-  }
-  .container {
-    max-width: 1280px;
-    margin: 0 auto;
-  }
-  /* Общие стили*/
-  
-  /* HEADER */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+body,
+html {
+  height: 100%;
+}
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+/* Общие стили*/
+
+/* HEADER */
 
 header {
   height: 120px;
@@ -89,309 +89,309 @@ header {
   padding: 30px 40px;
   background: var(--white-color);
 }
-  /* LOGO */
+/* LOGO */
 .logo {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 60px;
-  }
-  
-  .header-logo {
-    display: flex;
-    align-items: center;
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 32px;
-    line-height: 110%;
-    letter-spacing: 0.06em;
-    color: var(--color-dark-l-text);
-    text-decoration: none;
-  }
-  .header-logo:hover {
-    cursor: pointer;
-    color: var(--color-dark-3xl-text);
-    font-weight: 500;
-  }
-  .sub-logo {
-    display: flex;
-    align-items: center;
-    align-self: flex-end;
-    font-family: "Arial";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 13px;
-    line-height: 15px;
-    letter-spacing: 0.1em;
-    color: var(--color-dark-3xl-text);
-  }
-
-  /* NAVIGATION */
-.nav {
-    display: flex;
-  }
-  .nav-list {
-    display: flex;
-  }
-  .nav-item {
-    display: flex;
-    align-items: center;
-    margin-left: 35px;
-  }
-  .nav-link {
-    font-family: "Arial";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 15px;
-    line-height: 160%;
-    color: var(--color-dark-l-text);
-    text-decoration: none;
-    transition: 1s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 60px;
 }
-  .nav-link:hover {
-    color: var(--color-primary-light-hover);
-  }
-  .nav-link-our-pets {
-    font-family: "Arial";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 15px;
-    line-height: 160%;
-    color: var(--color-dark-3xl-text);
-    border-bottom: 3px solid var(--color-primary-normal);
-    text-decoration: none;
-    pointer-events: none;
-  }
 
-  /* OUR PETS */
+.header-logo {
+  display: flex;
+  align-items: center;
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 110%;
+  letter-spacing: 0.06em;
+  color: var(--color-dark-l-text);
+  text-decoration: none;
+}
+.header-logo:hover {
+  cursor: pointer;
+  color: var(--color-dark-3xl-text);
+  font-weight: 500;
+}
+.sub-logo {
+  display: flex;
+  align-items: center;
+  align-self: flex-end;
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 15px;
+  letter-spacing: 0.1em;
+  color: var(--color-dark-3xl-text);
+}
+
+/* NAVIGATION */
+.nav {
+  display: flex;
+}
+.nav-list {
+  display: flex;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  margin-left: 35px;
+}
+.nav-link {
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: var(--color-dark-l-text);
+  text-decoration: none;
+  transition: 1s;
+}
+.nav-link:hover {
+  color: var(--color-primary-light-hover);
+}
+.nav-link-our-pets {
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: var(--color-dark-3xl-text);
+  border-bottom: 3px solid var(--color-primary-normal);
+  text-decoration: none;
+  pointer-events: none;
+}
+
+/* OUR PETS */
 main {
   background: var(--color-light-l-background-sections);
   height: 1342px;
-  }
+}
 .our-pets-wrapper {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 80px 40px 100px;
-  }
-  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 80px 40px 100px;
+}
+
 .our-pets-title {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 35px;
-    line-height: 46px;
-    letter-spacing: 0.06em;
-    color: var(--color-dark-l-text);
-    width: 400px;
-    height: 90px;
-    align-self: center;
-    text-align: center;
-    margin-bottom: 60px;
-  }
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 46px;
+  letter-spacing: 0.06em;
+  color: var(--color-dark-l-text);
+  width: 400px;
+  height: 90px;
+  align-self: center;
+  text-align: center;
+  margin-bottom: 60px;
+}
 
 .wrapper-cards-of-pets {
-    display: grid;
-    grid-template-columns: 25% 25% 25% 25%;
-    grid-template-rows: 50% 50%;
-    gap: 0px 10px;
-    height: 930px;
-  }
-  .wrapper-button-our-pets {
-    display: flex;
-    align-self: center;
-    flex-direction: row;
-    justify-content: space-between;
-    margin-top: 30px;
-    width: 340px;
-    height: 52px;
-    cursor: pointer;
-    transition: 1s;
-  }
-  .wrapper-button-our-pets:hover {
-    transition: 1s;
-    cursor: pointer;
-    width: 300px;
-  }
-  .btn-arrow {
-    width: 52px;
-    height: 52px;
-    border: 2px solid var(--color-primary-normal);
-    box-sizing: border-box;
-    border-radius: 100px;
-    align-self: center;
-    cursor: pointer;
-    transition: 1s;
-    background-color: var(--color-light-l-background-sections);
-  }
-  .btn-arrow:hover {
-    cursor: pointer;
-    transition: 1s;
-    background-color: var(--color-primary-light-hover);
-  }
-  .btn-arrow-1 {
-    width: 52px;
-    height: 52px;
-    border: 2px solid var(--color-primary-normal);
-    box-sizing: border-box;
-    border-radius: 100px;
-    align-self: center;
-    background: var(--color-primary-normal);
-    cursor: pointer;
-    transition: 1s;
-  }
-  .btn-arrow-1:hover {
-    transition: 1s;
-    background-color: var(--color-primary-light-hover);
-  }
-  .btn-arrow-left {
-    width: 52px;
-    height: 52px;
-    border: 2px solid var(--color-dark-s-text);
-    box-sizing: border-box;
-    border-radius: 100px;
-    align-self: center;
-    color: var(--color-dark-s-text);
-    background-color: var(--color-light-l-background-sections);
-    pointer-events: none;
-  }
-  .cards-of-pets {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    background: var(--color-light-s-text);
-    border-radius: 9px;
-    width: 270px;
-    height: 435px;
-    transition: 1s;
-  }
-  .cards-of-pets:hover {
-    background: var(--white-color);
-    cursor: pointer;
-    box-shadow: 0 0 5px 1px var(--color-dark-s-text);
-    transition: 1s;
-  }
-  .cards-of-pets:hover .button-learn-more {
-    cursor: pointer;
-    background: var(--color-primary-light-hover);
-    transition: 1s;
-  }
-  .foto-pets {
-    width: 270px;
-    height: 270px;
-  }
-  .name-of-pets {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 23px;
-    display: flex;
-    align-self: center;
-    text-align: center;
-    letter-spacing: 0.06em;
-    color: var(--color-dark-l-text);
-  }
-  .button-learn-more {
-    display: flex;
-    align-self: center;
-    width: 187px;
-    height: 52px;
-    border-radius: 100px;
-    text-decoration: none;
-    border: 2px solid var(--color-primary-normal);
-    box-sizing: border-box;
-    margin-bottom: 30px;
-    transition: 1s;
-  }
-  .button-learn-more:hover {
-    cursor: pointer;
-    background: var(--color-primary-light-hover);
-    transition: 1s;
-  }
-  
-  .button-text {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 17px;
-    line-height: 130%;
-    color: var(--color-dark-3xl-text);
-    margin: auto;
-    letter-spacing: 0.06em;
-  }
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 50% 50%;
+  gap: 0px 10px;
+  height: 930px;
+}
+.wrapper-button-our-pets {
+  display: flex;
+  align-self: center;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 30px;
+  width: 340px;
+  height: 52px;
+  cursor: pointer;
+  transition: 1s;
+}
+.wrapper-button-our-pets:hover {
+  transition: 1s;
+  cursor: pointer;
+  width: 300px;
+}
+.btn-arrow {
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--color-primary-normal);
+  box-sizing: border-box;
+  border-radius: 100px;
+  align-self: center;
+  cursor: pointer;
+  transition: 1s;
+  background-color: var(--color-light-l-background-sections);
+}
+.btn-arrow:hover {
+  cursor: pointer;
+  transition: 1s;
+  background-color: var(--color-primary-light-hover);
+}
+.btn-arrow-1 {
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--color-primary-normal);
+  box-sizing: border-box;
+  border-radius: 100px;
+  align-self: center;
+  background: var(--color-primary-normal);
+  cursor: pointer;
+  transition: 1s;
+}
+.btn-arrow-1:hover {
+  transition: 1s;
+  background-color: var(--color-primary-light-hover);
+}
+.btn-arrow-left {
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--color-dark-s-text);
+  box-sizing: border-box;
+  border-radius: 100px;
+  align-self: center;
+  color: var(--color-dark-s-text);
+  background-color: var(--color-light-l-background-sections);
+  pointer-events: none;
+}
+.cards-of-pets {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--color-light-s-text);
+  border-radius: 9px;
+  width: 270px;
+  height: 435px;
+  transition: 1s;
+}
+.cards-of-pets:hover {
+  background: var(--white-color);
+  cursor: pointer;
+  box-shadow: 0 0 5px 1px var(--color-dark-s-text);
+  transition: 1s;
+}
+.cards-of-pets:hover .button-learn-more {
+  cursor: pointer;
+  background: var(--color-primary-light-hover);
+  transition: 1s;
+}
+.foto-pets {
+  width: 270px;
+  height: 270px;
+}
+.name-of-pets {
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 23px;
+  display: flex;
+  align-self: center;
+  text-align: center;
+  letter-spacing: 0.06em;
+  color: var(--color-dark-l-text);
+}
+.button-learn-more {
+  display: flex;
+  align-self: center;
+  width: 187px;
+  height: 52px;
+  border-radius: 100px;
+  text-decoration: none;
+  border: 2px solid var(--color-primary-normal);
+  box-sizing: border-box;
+  margin-bottom: 30px;
+  transition: 1s;
+}
+.button-learn-more:hover {
+  cursor: pointer;
+  background: var(--color-primary-light-hover);
+  transition: 1s;
+}
 
-  /* FOOTER */
+.button-text {
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 130%;
+  color: var(--color-dark-3xl-text);
+  margin: auto;
+  letter-spacing: 0.06em;
+}
+
+/* FOOTER */
 footer {
-    height: 350px;
-    background: url(../../assets/img/noise_transparent@2x.png),
-      radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
-      linear-gradient(0deg, #211f20, #211f20);
-  }
+  height: 350px;
+  background: url(../../assets/img/noise_transparent@2x.png),
+    radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
+    linear-gradient(0deg, #211f20, #211f20);
+}
 .footer-wrapper {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 40px 40px 0;
-  }
-  
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 40px 40px 0;
+}
+
 .contacts-wrapper {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 279px;
-    height: 234px;
-    margin-top: 15px;
-  }
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 279px;
+  height: 234px;
+  margin-top: 15px;
+}
 .address-wrapper {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 302px;
-    height: 234px;
-    margin-top: 15px;
-  }
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 302px;
+  height: 234px;
+  margin-top: 15px;
+}
 .footer-puppy-wrapper {
-    width: 300px;
-    height: 310px;
-  }
+  width: 300px;
+  height: 310px;
+}
 .footer-title {
-    height: 90px;
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 35px;
-    line-height: 130%;
-    letter-spacing: 0.06em;
-    color: var(--white-color);
-    align-self: flex-start;
-  }
-  .footer-link-container {
-    display: flex;
-    flex-direction: row;
-    align-self: flex-start;
-    align-items: center;
-    line-height: 115%;
-    transition: 1s;
-  }
-  .footer-link-container:hover .footer-list-item-text {
-    color: var(--color-primary-light-hover);
-    transition: 1s;
-  }
-  .footer-list-item-text {
-    font-family: "Georgia";
-    font-style: normal;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 115%;
-    letter-spacing: 0.06em;
-    color: var(--color-primary-normal);
-    margin-left: 20px;
-  }
-  .no-underline {
-    text-decoration: none;
-  }
-  .icon-place {
-    height: 32px;
-  }
+  height: 90px;
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: var(--white-color);
+  align-self: flex-start;
+}
+.footer-link-container {
+  display: flex;
+  flex-direction: row;
+  align-self: flex-start;
+  align-items: center;
+  line-height: 115%;
+  transition: 1s;
+}
+.footer-link-container:hover .footer-list-item-text {
+  color: var(--color-primary-light-hover);
+  transition: 1s;
+}
+.footer-list-item-text {
+  font-family: "Georgia";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 115%;
+  letter-spacing: 0.06em;
+  color: var(--color-primary-normal);
+  margin-left: 20px;
+}
+.no-underline {
+  text-decoration: none;
+}
+.icon-place {
+  height: 32px;
+}
