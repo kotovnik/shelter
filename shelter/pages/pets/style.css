@@ -82,7 +82,7 @@ header {
   height: 120px;
   background: var(--white-color);
 }
-.header-wrapper {
+.header {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -169,7 +169,7 @@ main {
   background: var(--color-light-l-background-sections);
   height: 1342px;
 }
-.our-pets-wrapper {
+.our-pets {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
