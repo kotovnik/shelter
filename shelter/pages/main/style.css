@@ -152,7 +152,7 @@ header {
   line-height: 160%;
   color: var(--color-dark-s-text);
   text-decoration: none;
-  transition: 1s;
+  transition: 0.5s;
 }
 .nav-link:hover {
   color: var(--color-primary-normal);
@@ -217,7 +217,7 @@ header {
   background: var(--color-primary-normal);
   border-radius: 100px;
   text-decoration: none;
-  transition: 1s;
+  transition: 0.5s;
 }
 
 .button:hover {
@@ -336,11 +336,13 @@ header {
   box-sizing: border-box;
   border-radius: 100px;
   align-self: center;
-  transition: 1s;
+  transition: 0.5s;
 }
 .btn-arrow:hover {
   cursor: pointer;
   background-color: var(--color-primary-light-hover);
+  border: 2px solid var(--color-primary-light-hover);
+
 }
 .cards-of-pets {
   display: flex;
@@ -350,18 +352,19 @@ header {
   border-radius: 9px;
   width: 270px;
   height: 435px;
-  transition: 1s;
+  transition: 0.5s;
 }
 .cards-of-pets:hover {
   background: var(--white-color);
   cursor: pointer;
   box-shadow: 0 0 5px 1px var(--color-dark-s-text);
-  transition: 1s;
+  transition: 0.5s;
 }
 .cards-of-pets:hover .button-learn-more {
   cursor: pointer;
   background: var(--color-primary-light-hover);
-  transition: 1s;
+  border: 2px solid var(--color-primary-light-hover);
+  transition: 0.5s;
 }
 .foto-pets {
   width: 270px;
@@ -389,12 +392,13 @@ header {
   border: 2px solid var(--color-primary-normal);
   box-sizing: border-box;
   margin-bottom: 30px;
-  transition: 1s;
+  transition: 0.5s;
 }
 .button-learn-more:hover {
   cursor: pointer;
-  background: #fae6d8;
-  transition: 1s;
+  background: var(--color-primary-light-hover);
+  border: 2px solid var(--color-primary-light-hover);
+  transition: 0.5s;
 }
 
 .button-know-rest {
@@ -407,12 +411,12 @@ header {
   border-radius: 100px;
   text-decoration: none;
   letter-spacing: 0.06em;
-  transition: 1s;
+  transition: 0.5s;
 }
 .button-know-rest:hover {
   cursor: pointer;
   background: var(--color-primary-light-hover);
-  transition: 1s;
+  transition: 0.5s;
 }
 .button-text-know-rest {
   font-family: "Georgia";
@@ -535,10 +539,10 @@ header {
   background-color: var(--color-primary-normal);
   border-radius: 9px;
   text-decoration: none;
-  transition: 1s;
+  transition: 0.5s;
 }
 .button-card:hover {
-  transition: 1s;
+  transition: 0.5s;
   background-color: var(--color-primary-light-hover);
 }
 .button-card-number {
@@ -615,11 +619,11 @@ footer {
   align-self: flex-start;
   align-items: center;
   line-height: 115%;
-  transition: 1s;
+  transition: 0.5s;
 }
 .footer-link-container:hover .footer-list-item-text {
   color: var(--color-primary-light-hover);
-  transition: 1s;
+  transition: 0.5s;
 }
 .footer-list-item-text {
   font-family: "Georgia";
@@ -630,6 +634,7 @@ footer {
   letter-spacing: 0.06em;
   color: var(--color-primary-normal);
   margin-left: 20px;
+  transition: 0.5s;
 }
 .no-underline {
   text-decoration: none;
@@ -637,8 +642,11 @@ footer {
 .icon-place {
   height: 32px;
 }
-.footer-link-container:hover .icon-place {
-  background-color: var(--color-dark-3xl-text);
-  box-shadow: 0 0 5px 3px var(--color-dark-3xl-text);
-  transition: 1s;
-}
+/* из за душного стрима Виталика закомменчу */
+
+/* .footer-link-container:hover .icon-place { */
+  /* background-color: var(--color-dark-3xl-text); */
+  /* box-shadow: 0 0 5px 3px var(--color-dark-3xl-text); */
+  /* из за душного стрима Виталика закомменчу */
+  /* transition: 0.5s; */
+/* } */
