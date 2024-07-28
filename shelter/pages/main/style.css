@@ -357,7 +357,7 @@ header {
 .cards-of-pets:hover {
   background: var(--white-color);
   cursor: pointer;
-  box-shadow: 0 0 5px 1px var(--color-dark-s-text);
+  /* box-shadow: 0 0 5px 1px var(--color-dark-s-text); */
   transition: 0.5s;
 }
 .cards-of-pets:hover .button-learn-more {
