@@ -215,6 +215,9 @@ main {
   transition: 0.5s;
 }
 .btn-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 52px;
   height: 52px;
   border: 2px solid var(--color-primary-normal);
@@ -232,6 +235,9 @@ main {
   border: 2px solid var(--color-primary-light-hover);
 }
 .btn-arrow-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 52px;
   height: 52px;
   border: 2px solid var(--color-primary-normal);
@@ -248,6 +254,9 @@ main {
   background-color: var(--color-primary-light-hover);
 } */
 .btn-arrow-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 52px;
   height: 52px;
   border: 2px solid var(--color-dark-s-text);
