@@ -210,10 +210,6 @@ main {
   height: 52px;
   transition: 0.5s;
 }
-.wrapper-button-our-pets:hover  {
-  width: 300px;
-  transition: 0.5s;
-}
 .btn-arrow {
   display: flex;
   justify-content: center;
