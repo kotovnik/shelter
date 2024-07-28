@@ -465,6 +465,9 @@ header {
   align-items: center;
   height: 113px;
 }
+.help-list-item-container a {
+  cursor: default;
+}
 .help-title-item {
   font-family: "Georgia";
   font-style: normal;
