@@ -277,6 +277,7 @@ main {
 .cards-of-pets:hover {
   background: var(--white-color);
   cursor: pointer;
+  box-shadow: 0 2px 35px 14px rgba(13, 13, 13, 0.04);
   /* box-shadow: 0 0 5px 1px var(--color-dark-s-text); */
   transition: 0.5s;
 }
