@@ -152,7 +152,7 @@ header {
   transition: 0.5s;
 }
 .nav-link:hover {
-  color: var(--color-dark3xl);
+  color: var(--color-dark-3xl-text);
 }
 .nav-link-our-pets {
   font-family: "Arial";
