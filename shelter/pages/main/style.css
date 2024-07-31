@@ -24,7 +24,7 @@
 }
 @font-face {
   font-family: "Georgia";
-  font-style: normal;
+  font-style: bold;
   font-weight: 400;
   src: url("../../assets/fonts/georgia/georgia-bold.ttf") format("truetype");
 }
