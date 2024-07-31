@@ -2,31 +2,31 @@
   font-family: "Arial";
   font-style: normal;
   font-weight: 400;
-  src: url("../../assets/fonts/arial/arial-regular.ttf") format("ttf");
+  src: url("../../assets/fonts/arial/arial-regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "Arial";
   font-style: bold;
   font-weight: 700;
-  src: url("../../assets/fonts/arial/arial-bold.ttf") format("ttf");
+  src: url("../../assets/fonts/arial/arial-bold.ttf") format("truetype");
 }
 @font-face {
   font-family: "Arial";
   font-style: italic;
   font-weight: 400;
-  src: url("../../assets/fonts/arial/arial-italic.ttf") format("ttf");
+  src: url("../../assets/fonts/arial/arial-italic.ttf") format("truetype");
 }
 @font-face {
   font-family: "Georgia";
   font-style: normal;
   font-weight: 400;
-  src: url("../../assets/fonts/arial/georgia-regular.ttf") format("ttf");
+  src: url("../../assets/fonts/georgia/georgia-regular.ttf") format("truetype");
 }
 @font-face {
   font-family: "Georgia";
   font-style: normal;
   font-weight: 400;
-  src: url("../../assets/fonts/arial/georgia-bold.ttf") format("ttf");
+  src: url("../../assets/fonts/georgia/georgia-bold.ttf") format("truetype");
 }
 /* Шрифты */
 @media screen {
