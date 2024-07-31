@@ -176,6 +176,7 @@ header {
     radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
     linear-gradient(0deg, #211f20, #211f20);
 }
+
 .not-only-wrapper {
   display: flex;
   flex-direction: row;
@@ -328,6 +329,9 @@ header {
   width: 990px;
 }
 .btn-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 52px;
   height: 52px;
   border: 2px solid var(--color-primary-normal);
@@ -342,7 +346,6 @@ header {
   cursor: pointer;
   background-color: var(--color-primary-light-hover);
   border: 2px solid var(--color-primary-light-hover);
-
 }
 .cards-of-pets {
   display: flex;
@@ -358,7 +361,6 @@ header {
   background: var(--white-color);
   cursor: pointer;
   box-shadow: 0 2px 35px 14px rgba(13, 13, 13, 0.04);
-  /* box-shadow: 0 0 5px 1px var(--color-dark-s-text); */
   transition: 0.5s;
 }
 .cards-of-pets:hover .button-learn-more {
