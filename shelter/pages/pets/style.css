@@ -165,7 +165,9 @@ header {
   text-decoration: none;
   pointer-events: none;
 }
-
+.burger {
+  display: none;
+}
 /* OUR PETS */
 main {
   background: var(--color-light-l-background-sections);

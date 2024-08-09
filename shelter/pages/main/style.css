@@ -168,7 +168,9 @@ header {
   text-decoration: none;
   pointer-events: none;
 }
-
+.burger {
+  display: none;
+}
 /* ABOUT */
 .not-only {
   height: 910px;
