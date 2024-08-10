@@ -451,12 +451,12 @@ footer {
     min-width: 601px
   }
   /* HEADER */
-  .header-wrapper {
+  .header {
     padding: 30px 30px 60px;
   }
 
   /*OUR PETS  */
-  .our-pets-wrapper {
+  .our-pets {
     padding: 80px 30px 75px;
   }
   .our-pets-title {
@@ -465,11 +465,12 @@ footer {
   .wrapper-cards-of-pets {
     display: flex;
     flex-wrap: wrap;
-    gap: 30px 40px;
+    /* gap: 30px 40px; */
+    gap: 30px 10px;
     justify-content: space-between;
     align-items: center;
-    padding-right: 62px;
-    padding-left: 62px;
+    padding-right: 64px;
+    padding-left: 64px;
   }
   .cards-of-pets-none768 {
     display: none;
