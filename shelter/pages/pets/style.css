@@ -496,12 +496,12 @@ footer {
 }
 @media screen and (min-width: 20px) and (max-width: 600px) {
   /* HEADER */
-  .header-wrapper {
+  .header {
     padding: 30px 20px;
   }
   /* OUR FRIENDS */
-  .our-pets-wrapper {
-    padding: 42px 10px;
+  .our-pets {
+    padding: 42px 40px 42px;
   }
   .our-pets-title {
     font-size: 25px;
