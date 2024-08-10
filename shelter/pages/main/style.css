@@ -28,7 +28,7 @@
   font-weight: 700;
   src: url("../../assets/fonts/georgia/georgia-bold.ttf") format("truetype");
 }
-/* Шрифты */
+
 @media screen {
   html,
   body {
