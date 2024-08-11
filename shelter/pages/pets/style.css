@@ -455,11 +455,7 @@ footer {
     gap: 30px 10px;
     justify-content: space-between;
     align-items: center;
-    padding-right: 64px;
-    padding-left: 64px;
-  }
-  .cards-of-pets-none768 {
-    display: none;
+    padding: 0 auto;
   }
   .wrapper-button-our-pets {
     margin-top: 40px;
@@ -479,6 +475,11 @@ footer {
   }
   .footer-puppy {
     margin: 65px auto 0;
+  }
+}
+@media screen and (min-Width: 600px) and (max-width: 1169px) {
+  .cards-of-pets-none768 {
+    display: none;
   }
 }
 @media screen and (min-width: 20px) and (max-width: 600px) {
