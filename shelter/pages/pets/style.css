@@ -435,7 +435,7 @@ footer {
   /* стили для 768*/
   .container {
     max-width: 1279px;
-    min-width: 601px
+    min-width: 541px;
   }
   /* HEADER */
   .header {
@@ -460,7 +460,6 @@ footer {
   .wrapper-button-our-pets {
     margin-top: 40px;
   }
-    /* FOOTER */
   .footer-wrapper {
     flex-wrap: wrap;
     padding: 30px 63px 0;
@@ -477,17 +476,31 @@ footer {
     margin: 65px auto 0;
   }
 }
-@media screen and (min-Width: 600px) and (max-width: 1169px) {
+@media screen and (min-Width: 600px) and (max-width: 877px) {
   .cards-of-pets-none768 {
     display: none;
   }
 }
-@media screen and (min-width: 20px) and (max-width: 600px) {
+@media screen and (min-width: 750px) and (max-width: 770px) {
+  .wrapper-cards-of-pets {
+    padding: 0 65px;
+  }
+}
+@media screen and (min-width: 560px) and (max-width: 750px) {
+  .wrapper-cards-of-pets {
+    padding: 0 auto;
+  }
+}
+@media screen and (min-width: 20px) and (max-width: 601px) {
   /* HEADER */
   .header {
     padding: 30px 20px;
   }
   /* OUR FRIENDS */
+  .container {
+    max-width: 520px;
+    min-width: 240px;
+  }
   .our-pets {
     padding: 42px 40px 42px;
   }
@@ -503,6 +516,7 @@ footer {
     gap: 30px;
     padding: 42px 0;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
   }
   .wrapper-button-our-pets {
@@ -553,5 +567,10 @@ footer {
     width: 260px;
     height: 269px;
     align-self: center;
+  }
+}
+@media screen and (min-width: 20px) and (max-width: 612px) {
+  .wrapper-cards-of-pets {
+    justify-content: center;
   }
 }
