@@ -1026,7 +1026,7 @@ footer {
 @media screen and (min-width: 770px) and (max-width: 1279px) {
   .puppy {
     width: 70vw;
-    height: 70vw;
+    /* height: 70vw; */
   }
 }
 @media screen and (min-width: 770px) and (max-width: 1000px) {
