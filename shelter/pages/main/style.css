@@ -823,6 +823,7 @@ footer {
   /* NOT ONLY */
   .not-only-wrapper {
     flex-direction: column;
+    padding: 180px 20px 0;
   }
   .not-only-container {
     max-width: 450px;
