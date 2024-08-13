@@ -1102,4 +1102,9 @@ footer {
     max-height: 272px;
   }
 }
+@media screen and (min-width: 20px) and (max-width: 361px) {
+  .not-only-title {
+    width: 280px;
+  }
+}
 
