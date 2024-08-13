@@ -167,6 +167,7 @@ main.header {
     radial-gradient(100% 215.42% at 0% 0%, #5b483a 0%, #262425 100%),
     linear-gradient(0deg, #211f20, #211f20);
 }
+
 .not-only-wrapper {
   display: flex;
   flex-direction: row;
@@ -1107,4 +1108,26 @@ footer {
     width: 280px;
   }
 }
+@media screen and (min-width: 779px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    /* linear-gradient(0deg, #211F20, #211F20), */
+    radial-gradient(75.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
+@media screen and (min-width: 400px) and (max-width: 780px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    /* linear-gradient(0deg, #211F20, #211F20), */
+    radial-gradient(72.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 401px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    radial-gradient(71.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
+
+
 

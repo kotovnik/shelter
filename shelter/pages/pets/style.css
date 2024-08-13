@@ -574,3 +574,23 @@ footer {
     justify-content: center;
   }
 }
+@media screen and (min-width: 779px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    /* linear-gradient(0deg, #211F20, #211F20), */
+    radial-gradient(75.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
+@media screen and (min-width: 400px) and (max-width: 780px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    /* linear-gradient(0deg, #211F20, #211F20), */
+    radial-gradient(72.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 401px) {
+  footer {
+    background: url(../../assets/img/noise_transparent@2x.png),
+    radial-gradient(71.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  }
+}
