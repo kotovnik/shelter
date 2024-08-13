@@ -711,7 +711,7 @@ footer {
 @media screen and (min-width: 601px) and (max-width: 1279px) {
   .container {
     max-width: 1279px;
-    min-width: 601px;
+    min-width: 560px;
   }
   /* HEADER */
   .header {
@@ -816,6 +816,7 @@ footer {
 @media screen and (min-width: 20px) and (max-width: 600px) {
   .container {
     max-width: 600px;
+    min-width: 260px;
   }
   /* HEADER */
   .header {
@@ -1026,7 +1027,6 @@ footer {
   }
   .puppy {
     width: 70vw;
-    /* height: 70vw; */
   }
 }
 @media screen and (min-width: 770px) and (max-width: 1279px) {
@@ -1075,35 +1075,31 @@ footer {
     height: 30vw;
   }
   .donation-wrapper {
-    padding: 42px 130px;
-  }
-}
-@media screen and (min-width: 601px) and (max-width: 760px) {
-  .donation-wrapper {
-    padding: 42px 80px;
+    padding: 42px 50px;
   }
 }
 @media screen and (min-width: 340px) and (max-width: 501px) {
   .donation-wrapper {
-    padding: 42px 25px;
+    padding: 42px 10px;
   }
 }
 @media screen and (min-width: 20px) and (max-width: 341px) {
   .not-only-wrapper {
     padding: 180px 10px 0;
   }
-  .not-only-container {
-    max-width: 300px;
-  }
-  .article {
-    max-width: 300px;
-  }
-  .not-only-title {
-    max-width: 250px;
-  }
   .donation-wrapper {
     padding: 42px 10px;
   }
+  .article {
+    width: 300px;
+    height: 96px;
+  }
 }
-
+@media screen and (min-width: 599px) and (max-width: 620px) {
+  .puppy {
+    margin-bottom: 0;
+    max-width: 260px;
+    max-height: 272px;
+  }
+}
 
