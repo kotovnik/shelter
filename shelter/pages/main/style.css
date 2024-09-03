@@ -627,8 +627,10 @@ footer {
 }
 /* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
 @media screen and (max-width: 767px) {
+  /* .nav {
+    display: none;
+  } */
   .nav {
-    /* display: none; */
     position: absolute;
     top: 0px;
     right: -100%;
@@ -652,9 +654,14 @@ footer {
     margin: auto;
     padding: 0;
   }
-  .nav-link:hover {
+  .nav-link {
     font-size: 32px;
+    color: var(--color-dark-s-text);
+    transition: 0.4s;
+  }
+  .nav-link:hover {
     color: var(--color-light-s-text);
+    transition: 0.4s;
   }
   .nav-link-about-the-shelter {
     font-size: 32px;
@@ -667,6 +674,7 @@ footer {
     display: inline-block;
     cursor: pointer;
     position: fixed;
+    padding: 20px 0;
     top: 49px;
     left: 450px;
     transform: translate(-50%, -50%);

@@ -390,45 +390,82 @@ footer {
 }
 /* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
 @media screen and (max-width: 767px) {
-  .nav {
+  /* .nav {
     display: none;
+  } */
+  .nav {
+    position: absolute;
+    top: 0px;
+    right: -100%;
+    /* background: var(--color-dark-3xl-text); */
+    background: var(--color-dark-3xl-text);
+    width: 320px;
+    height: 100%;
+  }
+  .nav .nav-list {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    text-align: center;
+    margin: auto;
+    gap: 40px;
+    /* list-style: none;
+    padding: 0; */
+  }
+  .nav .nav-item {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    padding: 0;
+  }
+  .nav-link {
+    font-size: 32px;
+    color: var(--color-dark-s-text);
+    transition: 0.4s;
+  }
+  .nav-link:hover {
+    color: var(--color-light-s-text);
+    transition: 0.4s;
+  }
+  .nav-link-our-pets {
+    font-size: 32px;
+    color: var(--color-light-s-text);
+  }
+  .nav.active {
+    right: 0;
   }
   .burger {
-    display: flex;
-    margin: 0;
-    padding: 20px 0;
-  }
-  /* .burger {
     display: inline-block;
     cursor: pointer;
     position: fixed;
+    padding: 20px 0;
     top: 49px;
-    right: 20px;
+    left: 450px;
     transform: translate(-50%, -50%);
-  } */
-  /* .bar1, .bar2, .bar3 {
+    z-index: 1000;
+  }
+  .bar1, .bar2, .bar3 {
     width: 30px;
     height: 2px;
     background-color: #000000;
     margin: 10px 0;
     transition: 0.4s;
-  } */
+  }
   /* Rotate first bar */
-  /* .change .bar1 {
+  .change .bar1 {
     -webkit-transform: rotate(-90deg) translate(-10px, 10px) ;
     transform: rotate(-90deg) translate(-10px, 10px) ;
   }
+  /* Fade out the second bar */
   .change .bar2 {
     -webkit-transform: rotate(-90deg) translate(2px, 0px) ;
     transform: rotate(-90deg) translate(2px, 0px) ;
-  } */
-  /* Fade out the second bar */
-
+  }
   /* Rotate last bar */
-  /* .change .bar3 {
+  .change .bar3 {
     -webkit-transform: rotate(90deg) translate(-14px, 10px) ;
     transform: rotate(90deg) translate(-14px, 10px) ;
-  } */
+  }
 }
 
 @media screen and (min-width: 601px) and (max-width: 1279px) {
