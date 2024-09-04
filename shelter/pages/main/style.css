@@ -627,10 +627,8 @@ footer {
 }
 /* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
 @media screen and (max-width: 767px) {
-  /* .nav {
-    display: none;
-  } */
   .nav {
+    display: none;
     position: absolute;
     top: 0px;
     right: -100%;
@@ -645,8 +643,6 @@ footer {
     text-align: center;
     margin: auto;
     gap: 40px;
-    /* list-style: none;
-    padding: 0; */
   }
   .nav .nav-item {
     display: flex;
@@ -659,16 +655,20 @@ footer {
     color: var(--color-dark-s-text);
     transition: 0.4s;
   }
-  .nav-link:hover {
+  /* .nav-link:hover {
     color: var(--color-light-s-text);
     transition: 0.4s;
-  }
+  } */
   .nav-link-about-the-shelter {
     font-size: 32px;
     color: var(--color-light-s-text);
   }
   .nav.active {
+    display: flex;
+    position: absolute;
+    transform: translate(0, 0);
     right: 0;
+    transition: 1s;
   }
   .burger {
     display: inline-block;
@@ -676,7 +676,8 @@ footer {
     position: fixed;
     padding: 20px 0;
     top: 49px;
-    left: 450px;
+    /* left: 450px; */
+    right: 20px;
     transform: translate(-50%, -50%);
     z-index: 1000;
   }
