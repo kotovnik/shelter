@@ -441,11 +441,9 @@ footer {
   .burger {
     display: inline-block;
     cursor: pointer;
-    position: fixed;
-    padding: 0 20px;
-    /* top: 49px; */
-    /* left: 450px; */
-    /* right: 20px; */
+    position: absolute;
+    top: 49px;
+    right: 20px;
     transform: translate(-50%, -50%);
     z-index: 1000;
   }
