@@ -423,10 +423,10 @@ footer {
     color: var(--color-dark-s-text);
     transition: 0.4s;
   }
-  /* .nav-link:hover {
-    color: var(--color-light-s-text);
-    transition: 0.4s;
-  } */
+  .nav-link:hover {
+    color: var(--color-dark-s-text);
+    transition: 0.5s;
+  }
   .nav-link-our-pets {
     font-size: 32px;
     color: var(--color-light-s-text);
