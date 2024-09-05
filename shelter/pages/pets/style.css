@@ -431,7 +431,7 @@ footer {
     font-size: 32px;
     color: var(--color-light-s-text);
   }
-  .nav.active {
+  .nav.open {
     display: flex;
     position: absolute;
     /* transform: translate(0, 0); */
@@ -455,19 +455,22 @@ footer {
     transition: 0.4s;
   }
   /* Rotate first bar */
-  .change .bar1 {
+  .active .bar1 {
     -webkit-transform: rotate(-90deg) translate(-10px, 10px) ;
     transform: rotate(-90deg) translate(-10px, 10px) ;
   }
   /* Fade out the second bar */
-  .change .bar2 {
+  .active .bar2 {
     -webkit-transform: rotate(-90deg) translate(2px, 0px) ;
     transform: rotate(-90deg) translate(2px, 0px) ;
   }
   /* Rotate last bar */
-  .change .bar3 {
+  .active .bar3 {
     -webkit-transform: rotate(90deg) translate(-14px, 10px) ;
     transform: rotate(90deg) translate(-14px, 10px) ;
+  }
+  .hidden {
+    overflow: hidden;
   }
 }
 
