@@ -667,7 +667,7 @@ footer {
   .nav.open {
     display: flex;
     position: absolute;
-    transform: translateX(10px);
+    /* transform: translateX(0, 0); */
     right: 0;
     transition: right 0.6s;
     z-index: 500;
