@@ -643,6 +643,7 @@ footer {
     align-self: center;
     text-align: center;
     margin: auto;
+    padding: 0;
     gap: 40px;
   }
   .nav .nav-item {
