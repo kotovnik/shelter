@@ -389,10 +389,7 @@ footer {
   height: 32px;
 }
 /* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
-@media screen and (max-width: 767px) {
-  /* .nav {
-    display: none;
-  } */
+@media screen and (max-width: 767.98px) {
   .nav {
     /* display: none; */
     position: fixed;
