@@ -34,3 +34,22 @@ document.addEventListener("click", function (link) {
     document.body.classList.remove('hidden');
     };
 });
+
+// slider
+const sliderButtonRight = document.querySelector('#slider-button-right');
+const sliderButtonLeft = document.querySelector('#slider-button-left');
+const slider = document.querySelector('#slider');
+
+sliderButtonLeft.addEventListener('click', () => {
+    slider.classList.add('transition-left');
+})
+slider.addEventListener('animationend', () => {
+    slider.classList.remove('transition-left');
+})
+
+sliderButtonRight.addEventListener('click', () => {
+    slider.classList.add('transition-right');
+})
+slider.addEventListener('animationend', () => {
+    slider.classList.remove('transition-right');
+})
