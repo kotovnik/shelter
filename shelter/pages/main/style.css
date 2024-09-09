@@ -301,14 +301,29 @@ main.header {
   justify-content: space-between;
   margin: 60px 0;
 }
+.slider-wrapper {
+  /* width: 640px; */
+  overflow: hidden;
+}
+.slider {
+  position: relative;
+  left: -1130px;
+  display: flex;
+  flex-direction: row;
+  gap: 90px;
+}
 .cards-of-pets-container {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   width: 990px;
+  /* добавочное ниже */
+  gap: 90px;
+  margin-left: 50px;
 }
 .btn-arrow {
   display: flex;
+  flex-shrink: 0;
   justify-content: center;
   align-items: center;
   width: 52px;
@@ -1148,6 +1163,23 @@ footer {
     background: url(../../assets/img/noise_transparent@2x.png),
     radial-gradient(71.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
   }
+}
+/* анимация слайдера */
+@keyframes move-right {
+  from {left: -1130px;}
+  to {left: -2260px}
+}
+.transition-right {
+  animation-name: move-right;
+  animation-duration: 2s;
+}
+@keyframes move-left {
+  from {left: -1130px;}
+  to {left: 0px}
+}
+.transition-left {
+  animation-name: move-left;
+  animation-duration: 2s;
 }
 
 
