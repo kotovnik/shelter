@@ -336,12 +336,12 @@ main.header {
   align-self: center;
   transition: 0.5s;
 }
-.btn-arrow:hover {
+/* .btn-arrow:hover {
   cursor: pointer;
   background-color: var(--color-primary-light-hover);
   border: 2px solid var(--color-primary-light-hover);
   transition: 0.5s;
-}
+} */
 .arrow-740 {
   display: none;
 }
@@ -672,10 +672,6 @@ footer {
     color: var(--color-dark-s-text);
     transition: 0.4s;
   }
-  /* .nav-link:hover {
-    color: var(--color-light-s-text);
-    transition: 0.4s;
-  } */
   .nav-link-about-the-shelter {
     font-size: 32px;
     color: var(--color-light-s-text);
@@ -1164,6 +1160,22 @@ footer {
     radial-gradient(71.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
   }
 }
+/* при использовании основного механизма ввода можно без труда навести указатель на элемент */
+@media (hover: hover) {
+  .btn-arrow:hover {
+    cursor: pointer;
+    background-color: var(--color-primary-light-hover);
+    border: 2px solid var(--color-primary-light-hover);
+    transition: 0.5s;
+  }
+  .nav-link:hover {
+    color: var(--color-light-s-text);
+    transition: 0.4s;
+  }
+}
+/* @media (pointer: fine) {  основной механизм ввода данных включает в себя точное указывающее устройство
+
+} */
 /* анимация слайдера */
 @keyframes move-right {
   from {left: -1130px;}

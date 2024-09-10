@@ -40,16 +40,32 @@ const sliderButtonRight = document.querySelector('#slider-button-right');
 const sliderButtonLeft = document.querySelector('#slider-button-left');
 const slider = document.querySelector('#slider');
 
-sliderButtonLeft.addEventListener('click', () => {
+const moveLeft = () => {
     slider.classList.add('transition-left');
-})
-slider.addEventListener('animationend', () => {
-    slider.classList.remove('transition-left');
-})
-
-sliderButtonRight.addEventListener('click', () => {
+    sliderButtonLeft.removeEventListener('click', moveLeft);
+    sliderButtonRight.removeEventListener('click', moveRight);
+};
+const moveRight = () => {
     slider.classList.add('transition-right');
+    sliderButtonRight.removeEventListener('click', moveRight);
+    sliderButtonLeft.removeEventListener('click', moveLeft);
+};
+sliderButtonLeft.addEventListener('click', moveLeft);
+sliderButtonRight.addEventListener('click', moveRight);
+
+slider.addEventListener('animationend', (animation) => {
+    if (animation.animationName === 'move-left') {
+        slider.classList.remove('transition-left');
+        const sliderItemLeft = document.querySelector('#slider-item-left').innerHTML;
+        document.querySelector('#slider-item-active').innerHTML = sliderItemLeft;
+    }
+    if ((animation.animationName === 'move-right')) {
+        slider.classList.remove('transition-right');
+        const sliderItemRight = document.querySelector('#slider-item-right').innerHTML;
+        document.querySelector('#slider-item-active').innerHTML = sliderItemRight;
+    }
+    sliderButtonLeft.addEventListener('click', moveLeft);
+    sliderButtonRight.addEventListener('click', moveRight);
 })
-slider.addEventListener('animationend', () => {
-    slider.classList.remove('transition-right');
-})
+// delete
+// document.querySelector('#slider-item-left').innerHTML = ''
