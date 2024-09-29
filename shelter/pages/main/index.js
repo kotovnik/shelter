@@ -39,6 +39,16 @@ document.addEventListener("click", function (link) {
 const sliderButtonRight = document.querySelector('#slider-button-right');
 const sliderButtonLeft = document.querySelector('#slider-button-left');
 const slider = document.querySelector('#slider');
+const sliderItemLeft = document.querySelector('#slider-item-left');
+const sliderItemRight = document.querySelector('#slider-item-right');
+const createCardOfSlider = () => {
+    const cardOfPets = document.createElement('div');
+    cardOfPets.classList.add("cards-of-pets");
+    let random = Math.floor(Math.random() * 8); // от нуля до восьми
+    cardOfPets.innerText(random);
+    console.log(cardOfPets);
+    return cardOfPets;
+}
 
 const moveLeft = () => {
     slider.classList.add('transition-left');
@@ -54,10 +64,19 @@ sliderButtonLeft.addEventListener('click', moveLeft);
 sliderButtonRight.addEventListener('click', moveRight);
 
 slider.addEventListener('animationend', (animation) => {
+    //let itemChange;
     if (animation.animationName === 'move-left') {
         slider.classList.remove('transition-left');
+        //itemChange = sliderItemLeft;
         const sliderItemLeft = document.querySelector('#slider-item-left').innerHTML;
         document.querySelector('#slider-item-active').innerHTML = sliderItemLeft;
+        // sliderItemLeft.innerHTML = "";
+        // sliderItemLeft.appendChild(cardOfPets);
+        // const arrNewCadrs = [];
+        // for (let i = 0; i < 3; i++) {
+        // const card = createCardOfSlider();
+        // arrNewCadrs.push(card);
+        // }
     }
     if ((animation.animationName === 'move-right')) {
         slider.classList.remove('transition-right');
@@ -67,5 +86,4 @@ slider.addEventListener('animationend', (animation) => {
     sliderButtonLeft.addEventListener('click', moveLeft);
     sliderButtonRight.addEventListener('click', moveRight);
 })
-// delete
 // document.querySelector('#slider-item-left').innerHTML = ''
