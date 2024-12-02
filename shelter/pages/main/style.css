@@ -1173,9 +1173,6 @@ footer {
     transition: 0.4s;
   }
 }
-/* @media (pointer: fine) {  основной механизм ввода данных включает в себя точное указывающее устройство
-
-} */
 /* анимация слайдера */
 @keyframes move-right {
   from {left: -1130px;}
